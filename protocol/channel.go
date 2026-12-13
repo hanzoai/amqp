@@ -9,7 +9,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/hanzoai/amqp/wire"
+	"hanzo.ai/amqp/wire"
 	"github.com/nats-io/nats.go"
 	"github.com/nats-io/nats.go/jetstream"
 	"github.com/nats-io/nuid"

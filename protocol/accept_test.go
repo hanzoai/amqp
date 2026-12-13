@@ -5,7 +5,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/hanzoai/amqp/protocol"
+	"hanzo.ai/amqp/protocol"
 	amqp "github.com/rabbitmq/amqp091-go"
 )
 
