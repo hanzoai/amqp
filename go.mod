@@ -1,4 +1,4 @@
-module github.com/hanzoai/amqp
+module hanzo.ai/amqp
 
 go 1.27.1
 

@@ -9,7 +9,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/hanzoai/amqp/wire"
+	"hanzo.ai/amqp/wire"
 )
 
 // Class ids (§1.2).

@@ -10,8 +10,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/hanzoai/amqp/protocol"
-	"github.com/hanzoai/amqp/wire"
+	"hanzo.ai/amqp/protocol"
+	"hanzo.ai/amqp/wire"
 	"github.com/nats-io/nats-server/v2/server"
 	"github.com/nats-io/nats.go"
 	"github.com/nats-io/nats.go/jetstream"

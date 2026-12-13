@@ -16,7 +16,7 @@ import (
 
 	"github.com/luxfi/log"
 
-	"github.com/hanzoai/amqp/protocol"
+	"hanzo.ai/amqp/protocol"
 )
 
 // version is overridden at build time via -ldflags "-X main.version=...".
