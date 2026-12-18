@@ -14,7 +14,7 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/luxfi/log"
+	"lux.network/log"
 
 	"hanzo.ai/amqp/protocol"
 )
