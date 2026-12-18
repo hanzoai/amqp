@@ -3,11 +3,11 @@ module hanzo.ai/amqp
 go 1.27.1
 
 require (
-	github.com/luxfi/log v1.6.0
 	github.com/nats-io/nats-server/v2 v2.12.3
 	github.com/nats-io/nats.go v1.50.0
 	github.com/nats-io/nuid v1.0.1
 	github.com/rabbitmq/amqp091-go v1.14.0
+	lux.network/log v1.6.5
 )
 
 require (
@@ -21,12 +21,8 @@ require (
 	github.com/google/uuid v1.6.0 // indirect
 	github.com/grandcat/zeroconf v1.0.0 // indirect
 	github.com/klauspost/compress v1.18.6 // indirect
-	github.com/luxfi/accel v1.2.4 // indirect
-	github.com/luxfi/crypto v1.20.2 // indirect
-	github.com/luxfi/mdns v0.1.1 // indirect
-	github.com/luxfi/zap v1.2.6 // indirect
-	github.com/mattn/go-colorable v0.1.14 // indirect
-	github.com/mattn/go-isatty v0.0.21 // indirect
+	github.com/mattn/go-colorable v0.1.15 // indirect
+	github.com/mattn/go-isatty v0.0.22 // indirect
 	github.com/miekg/dns v1.1.72 // indirect
 	github.com/minio/highwayhash v1.0.4-0.20251030100505-070ab1a87a76 // indirect
 	github.com/nats-io/jwt/v2 v2.8.0 // indirect
@@ -46,4 +42,8 @@ require (
 	golang.org/x/time v0.14.0 // indirect
 	golang.org/x/tools v0.47.0 // indirect
 	gopkg.in/natefinch/lumberjack.v2 v2.2.1 // indirect
+	lux.network/accel v1.3.4 // indirect
+	lux.network/crypto v1.20.17 // indirect
+	lux.network/mdns v0.2.2 // indirect
+	lux.network/zap v1.2.13 // indirect
 )
